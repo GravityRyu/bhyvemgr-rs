@@ -37,7 +37,7 @@ install -m 0644 bhyvemgr-rs.svg /usr/local/share/icons/hicolor/scalable/apps/
 ```sh
 mkdir -p distfiles
 bsdtar -cJf distfiles/bhyvemgr-rs-0.2.4.tar.xz -s ',^,bhyvemgr-rs-0.2.4/,' \
-    Cargo.toml Cargo.lock README.md bhyvemgr-rs.desktop bhyvemgr-rs.svg crates vendor
+    Cargo.toml Cargo.lock README.md LICENSE bhyvemgr-rs.desktop bhyvemgr-rs.svg crates vendor
 make -C ports/sysutils/bhyvemgr-rs DISTDIR="$PWD/distfiles" BATCH=yes makesum
 make -C ports/sysutils/bhyvemgr-rs DISTDIR="$PWD/distfiles" BATCH=yes stage
 make -C ports/sysutils/bhyvemgr-rs DISTDIR="$PWD/distfiles" BATCH=yes check-plist

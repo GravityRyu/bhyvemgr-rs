@@ -9,6 +9,7 @@ MAINTAINER=	ports@FreeBSD.org
 COMMENT=	Chinese-language bhyve manager for Wayland
 
 LICENSE=	BSD3CLAUSE
+LICENSE_FILE=	${WRKSRC}/LICENSE
 
 ONLY_FOR_ARCHS=	amd64 aarch64
 RUN_DEPENDS=	bhyvemgrd>=1.2.0:sysutils/bhyvemgrd
