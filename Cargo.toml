@@ -1,0 +1,42 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/bhyvemgr-core",
+    "crates/bhyvemgr-ui",
+    "crates/bhyvemgr-faked",
+]
+exclude = ["vendor/iced_core", "vendor/iced_tiny_skia", "vendor/iced_winit"]
+
+[workspace.package]
+version = "0.2.4"
+edition = "2024"
+rust-version = "1.88"
+license = "BSD-3-Clause"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.40", features = ["full"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+futures = "0.3"
+uuid = { version = "1.10", features = ["v4"] }
+ipnet = "2.10"
+thiserror = "2.0"
+tempfile = "3"
+libc = "0.2"
+tracing = "0.1"
+dark-light = { version = "3", default-features = false, features = ["tokio"] }
+iced = { version = "0.14", default-features = false, features = [
+    "tiny-skia",
+    "tokio",
+    "wayland",
+    "advanced",
+    "crisp",
+    "web-colors",
+    "svg",
+] }
+
+[patch.crates-io]
+iced_core = { path = "vendor/iced_core" }
+iced_tiny_skia = { path = "vendor/iced_tiny_skia" }
+iced_winit = { path = "vendor/iced_winit" }

@@ -1,0 +1,3 @@
+BhyveMgr-RS is a FreeBSD desktop manager for bhyve. It uses a Chinese-language
+Breeze interface on Wayland and connects to the local bhyvemgrd daemon.
+It shares on-disk VM definitions with the original BhyveMgr application.

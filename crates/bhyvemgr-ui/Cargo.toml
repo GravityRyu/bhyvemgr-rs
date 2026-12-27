@@ -1,0 +1,26 @@
+[package]
+name = "bhyvemgr-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "bhyvemgr-ui"
+path = "src/main.rs"
+
+[dependencies]
+bhyvemgr-core = { path = "../bhyvemgr-core" }
+iced.workspace = true
+tokio.workspace = true
+futures.workspace = true
+dark-light.workspace = true
+uuid.workspace = true
+serde_json.workspace = true
+libc.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+iced_runtime = "0.14"
+iced_tiny_skia = { version = "0.14", default-features = false }
+tiny-skia = "0.11"

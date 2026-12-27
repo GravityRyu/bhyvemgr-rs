@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=BhyveMgr-RS 虚拟机管理器
+GenericName=Bhyve 虚拟机管理器
+Comment=管理 FreeBSD bhyve 虚拟机
+Exec=/usr/local/bin/bhyvemgr-ui
+TryExec=/usr/local/bin/bhyvemgr-ui
+Icon=bhyvemgr-rs
+Terminal=false
+Categories=System;
+StartupNotify=true
